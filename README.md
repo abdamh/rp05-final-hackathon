@@ -24,8 +24,8 @@ This project checks whether student hackathon teams meet the registration rules 
 
 - Product Owner: عبدالملك المالكي
 
-- Software Developer: فيصل الشهراني
+- Software Developer: عبدالملك المالكي
 
-- QA Tester: صقر الباز
+- QA Tester: عبدالملك المالكي
 
-- QA Engineer: اياد الميمان
+- QA Engineer: عبدالملك المالكي
