@@ -22,10 +22,10 @@ This project checks whether student hackathon teams meet the registration rules 
 
 ## Team
 
-- Product Owner: (add name)
+- Product Owner: Sara Al-Harbi
 
-- Software Developer: (add name)
+- Software Developer: Nora Al-Qahtani
 
-- QA Tester: (add name)
+- QA Tester: Reem Al-Otaibi
 
-- QA Engineer: (add name)
+- QA Engineer: Lina Al-Dosari
